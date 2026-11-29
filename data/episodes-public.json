@@ -354,5 +354,19 @@
       "instagram": "https://www.instagram.com/reel/DgPuZ-7tdGN/",
       "facebook": "https://www.facebook.com/reel/1472000318472035/"
     }
+  },
+  {
+    "id": "EP-30",
+    "title": "الصندوق الأسود",
+    "series": null,
+    "part": null,
+    "published": "2026-11-29",
+    "status": "published",
+    "cover": "card-ep30.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/nh8ggpCrvps",
+      "instagram": "https://www.instagram.com/reel/DgU9RhQN8r4/",
+      "facebook": "https://www.facebook.com/reel/2561927034217410/"
+    }
   }
 ]
