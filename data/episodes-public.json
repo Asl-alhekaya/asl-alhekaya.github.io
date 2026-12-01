@@ -368,5 +368,19 @@
       "instagram": "https://www.instagram.com/reel/DgU9RhQN8r4/",
       "facebook": "https://www.facebook.com/reel/2561927034217410/"
     }
+  },
+  {
+    "id": "EP-PIN",
+    "title": "الرقم السري",
+    "series": null,
+    "part": null,
+    "published": "2026-12-01",
+    "status": "published",
+    "cover": "card-ep-pin.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/Z0KO8sBZgB0",
+      "instagram": "https://www.instagram.com/reel/DgaSQMOtIvT/",
+      "facebook": "https://www.facebook.com/reel/1051391121345817/"
+    }
   }
 ]
