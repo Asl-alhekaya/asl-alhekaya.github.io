@@ -382,5 +382,19 @@
       "instagram": "https://www.instagram.com/reel/DgaSQMOtIvT/",
       "facebook": "https://www.facebook.com/reel/1051391121345817/"
     }
+  },
+  {
+    "id": "EP-VOLVO",
+    "title": "حزام الأمان",
+    "series": null,
+    "part": null,
+    "published": "2026-12-03",
+    "status": "published",
+    "cover": "card-ep-volvo.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/wPe-Z8v-y04",
+      "instagram": "https://www.instagram.com/reel/DgfB9hpi9EZ/",
+      "facebook": "https://www.facebook.com/reel/4655820361328067/"
+    }
   }
 ]
