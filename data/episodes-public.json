@@ -396,5 +396,19 @@
       "instagram": "https://www.instagram.com/reel/DgfB9hpi9EZ/",
       "facebook": "https://www.facebook.com/reel/4655820361328067/"
     }
+  },
+  {
+    "id": "EP-JACUZZI",
+    "title": "الجاكوزي",
+    "series": null,
+    "part": null,
+    "published": "2026-12-05",
+    "status": "published",
+    "cover": "card-ep-jacuzzi.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/1SKKYBJhuIk",
+      "instagram": "https://www.instagram.com/reel/DgkbwCjtlMH/",
+      "facebook": "https://www.facebook.com/reel/3705714222900330/"
+    }
   }
 ]
