@@ -410,5 +410,19 @@
       "instagram": "https://www.instagram.com/reel/DgkbwCjtlMH/",
       "facebook": "https://www.facebook.com/reel/3705714222900330/"
     }
+  },
+  {
+    "id": "EP-VOLLEYBALL",
+    "title": "الكرة الطائرة",
+    "series": null,
+    "part": null,
+    "published": "2026-12-07",
+    "status": "published",
+    "cover": "episodes/EP-VOLLEYBALL/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/6iTc51nRWz0",
+      "instagram": "https://www.instagram.com/reel/DgqUl_gxDvE/",
+      "facebook": "https://www.facebook.com/reel/994101106736106/"
+    }
   }
 ]
