@@ -438,5 +438,19 @@
       "instagram": "https://www.instagram.com/reel/DguJvDQRee8/",
       "facebook": "https://www.facebook.com/reel/1035642032213612/"
     }
+  },
+  {
+    "id": "EP-HIGH_HEELS",
+    "title": "الكعب العالي",
+    "series": null,
+    "part": null,
+    "published": "2026-12-11",
+    "status": "published",
+    "cover": "episodes/EP-HIGH_HEELS/publish/cover.png",
+    "links": {
+      "youtube": "OxdYa1-CFSw",
+      "instagram": "https://www.instagram.com/reel/DgzbciRNbU5/",
+      "facebook": "https://www.facebook.com/reel/1462650959363415/"
+    }
   }
 ]
