@@ -452,5 +452,19 @@
       "instagram": "https://www.instagram.com/reel/DgzbciRNbU5/",
       "facebook": "https://www.facebook.com/reel/1462650959363415/"
     }
+  },
+  {
+    "id": "EP-ULTRASOUND",
+    "title": "السونار الطبي",
+    "series": null,
+    "part": null,
+    "published": "2026-12-13",
+    "status": "published",
+    "cover": "episodes/EP-ULTRASOUND/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/SAiDXajpK_8",
+      "instagram": "https://www.instagram.com/reel/Dg5eB_HNqQe/",
+      "facebook": "https://www.facebook.com/reel/2187203931892559/"
+    }
   }
 ]
