@@ -67,7 +67,7 @@ DM_URL = "https://ig.me/m/asl.alhekaya_tv"  # opens a direct message to the Inst
 SUGGEST_URL = "https://docs.google.com/forms/d/e/1FAIpQLSedk0L4NDfFcKsEDVEF9TqHzi3TysLcbzONCDBg_SR7AdgwMQ/viewform"  # «اقترح حكاية»: Google Form "اقترح حكاية - أصل الحكاية" (owner's channel Google account, anyone with the link, no sign-in, one required paragraph question); answers go to the Sheet «اقتراحات الحكايات - أصل الحكاية» (studio/suggestions/suggestions.py reads the new ones); fall back to DM_URL if it is ever deleted
 CONTACT_EMAIL = "aslalhekaya.tv@gmail.com"  # «تواصل معنا»: the official email (owner 2026-11-07); empty = no mail button, Instagram DM only
 CONTACT_NOTE = ""  # optional line under the contact title; empty = the default line (no words about ads, sponsorship or prices: owner 2026-11-07)
-START_HERE = ("EP-19", "EP-18", "EP-16", "EP-13")  # «ابدأ من هنا»: preferred episode ids, first three that are public and not the featured latest
+START_HERE = ("EP-19", "EP-26", "EP-INDOMIE", "EP-21", "EP-18", "EP-16", "EP-13")  # «ابدأ من هنا»: preferred episode ids, the most watched first (2026-12-18), first three that are public and not the featured latest
 OG_IMAGE = "assets/og-links.jpg"  # 1200x630 card made by studio/site/make_og.py
 
 # ---- Inline suggestion box on the home page's first screen (design v2, owner «ابدأ البناء» 2026-11-22). ----
