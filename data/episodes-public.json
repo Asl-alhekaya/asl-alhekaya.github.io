@@ -480,5 +480,20 @@
       "instagram": "https://www.instagram.com/reel/DhBXwxBNuql/",
       "facebook": "https://www.facebook.com/reel/1498954386640953/"
     }
+  },
+  {
+    "id": "EP-SURGICAL_GLOVES",
+    "title": "القفاز الطبي",
+    "series": null,
+    "part": null,
+    "published": "2026-12-18",
+    "status": "published",
+    "cover": "episodes/EP-SURGICAL_GLOVES/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/3jbGi5ojwTI",
+      "instagram": "https://www.instagram.com/reel/DhFelGmNVcu/",
+      "facebook": "https://www.facebook.com/reel/1109957162056697/",
+      "tiktok": "https://tiktok.com/@asl.alhekaya_tv/video/7720580709865295110"
+    }
   }
 ]
