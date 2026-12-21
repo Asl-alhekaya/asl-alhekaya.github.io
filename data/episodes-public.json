@@ -495,5 +495,20 @@
       "facebook": "https://www.facebook.com/reel/1109957162056697/",
       "tiktok": "https://tiktok.com/@asl.alhekaya_tv/video/7720580709865295110"
     }
+  },
+  {
+    "id": "EP-CORN_FLAKES",
+    "title": "رقائق الذرة",
+    "series": null,
+    "part": null,
+    "published": "2026-12-21",
+    "status": "published",
+    "cover": "episodes/EP-CORN_FLAKES/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/n3v1Yr5CY7c",
+      "instagram": "https://www.instagram.com/reel/DhOB8KSt-cJ/",
+      "facebook": "https://www.facebook.com/reel/1092616857124634/",
+      "tiktok": "https://www.tiktok.com/@asl.alhekaya_tv/video/7721813443430403346"
+    }
   }
 ]
