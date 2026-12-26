@@ -510,5 +510,20 @@
       "facebook": "https://www.facebook.com/reel/1092616857124634/",
       "tiktok": "https://www.tiktok.com/@asl.alhekaya_tv/video/7721813443430403346"
     }
+  },
+  {
+    "id": "EP-LIQUID_PAPER",
+    "title": "سائل التصحيح",
+    "series": null,
+    "part": null,
+    "published": "2026-12-24",
+    "status": "published",
+    "cover": "episodes/EP-LIQUID_PAPER/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/-mV-ejTOymw",
+      "instagram": "https://www.instagram.com/reel/DhVsIhLh7rf/",
+      "facebook": "https://www.facebook.com/reel/1911642953365412/",
+      "tiktok": "https://www.tiktok.com/@asl.alhekaya_tv/video/7722917745699998977"
+    }
   }
 ]
