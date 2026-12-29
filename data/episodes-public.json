@@ -525,5 +525,19 @@
       "facebook": "https://www.facebook.com/reel/1911642953365412/",
       "tiktok": "https://www.tiktok.com/@asl.alhekaya_tv/video/7722917745699998977"
     }
+  },
+  {
+    "id": "EP-BAND_AID",
+    "title": "لاصق الجروح",
+    "series": null,
+    "part": null,
+    "published": "2026-12-28",
+    "status": "published",
+    "cover": "episodes/EP-BAND_AID/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/p6MBfr8lASo",
+      "instagram": "https://www.instagram.com/reel/DhgGZ1YhPDW/",
+      "facebook": "https://www.facebook.com/reel/4668114033506555/"
+    }
   }
 ]
