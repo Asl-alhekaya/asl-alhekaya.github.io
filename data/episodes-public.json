@@ -539,5 +539,19 @@
       "instagram": "https://www.instagram.com/reel/DhgGZ1YhPDW/",
       "facebook": "https://www.facebook.com/reel/4668114033506555/"
     }
+  },
+  {
+    "id": "EP-PADEL",
+    "title": "الجدار الذي حبس الكرة",
+    "series": null,
+    "part": null,
+    "published": "2027-01-01",
+    "status": "published",
+    "cover": "episodes/EP-PADEL/publish/cover.png",
+    "links": {
+      "youtube": "https://youtube.com/shorts/0B8e5p34dmA",
+      "instagram": "https://www.instagram.com/reel/DhqXPeSuzDy/",
+      "facebook": "https://www.facebook.com/reel/2303438983940521/"
+    }
   }
 ]
